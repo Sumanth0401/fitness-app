@@ -1,0 +1,9 @@
+com/example/fitness/service/AIService.class
+com/example/fitness/model/Plan.class
+com/example/fitness/service/WorkoutService.class
+com/example/fitness/repository/PlanRepository.class
+com/example/fitness/controller/WorkoutController.class
+com/example/fitness/FitnessApplication.class
+com/example/fitness/controller/HomeController.class
+com/example/fitness/model/Workout.class
+com/example/fitness/model/PlanEntity.class

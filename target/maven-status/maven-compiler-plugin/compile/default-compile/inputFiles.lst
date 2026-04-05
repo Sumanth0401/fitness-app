@@ -1,0 +1,9 @@
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/FitnessApplication.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/controller/HomeController.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/controller/WorkoutController.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/model/Plan.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/model/PlanEntity.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/model/Workout.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/repository/PlanRepository.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/service/AIService.java
+/Users/batlaguntasumanth/Downloads/fitness/backend/src/main/java/com/example/fitness/service/WorkoutService.java
